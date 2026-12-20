@@ -10,6 +10,9 @@ choose **any whole percentage from 60% to 100%** as your charge limit.
 For example, `max-charge 80` starts a background process that turns on
 Conservation Mode when the battery reaches 80%.
 
+If you prefer a graphical interface, see the sister project
+[Lenovo Charge Limit](https://github.com/ma-zal/lenovo-charge-limit).
+
 ## Features
 
 - Check the battery level and charging settings from PowerShell or Command Prompt.
